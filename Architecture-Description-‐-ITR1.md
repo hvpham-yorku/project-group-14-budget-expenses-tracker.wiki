@@ -97,11 +97,9 @@ These classes only store data and do not contain business logic.
 
 ## Overall flow of the system
 
-The interaction between the components works as follows:
+The interaction between the components works like this:
 
 GUI or Controller  
-→ BudgetService  
-→ InMemoryExpenseStore (stub data store)  
-→ Domain models (Expense, Term)
-
-This separation keeps the system simple, testable, and easy to extend in future iterations.
+- BudgetService  
+- InMemoryExpenseStore (stub data store)  
+- Domain models (Expense, Term)

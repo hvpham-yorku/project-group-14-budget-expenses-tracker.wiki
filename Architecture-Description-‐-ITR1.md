@@ -1,5 +1,5 @@
 # Architecture (ITR1)
-
+![Architecture sketch](https://github.com/hvpham-yorku/project-group-14-budget-expenses-tracker/raw/main/docs/architecture-itr1.png)
 ## Overview
 
 For Iteration 1, our goal was to build the core parts of the Student Budget & Expenses Tracker.

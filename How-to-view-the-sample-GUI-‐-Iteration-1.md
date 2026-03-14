@@ -25,7 +25,7 @@ This project contains the backend and a simple GUI page for Iteration 1.
    ./mvnw spring-boot:run
 
 5. Open your browser and go to:
-   http://localhost:8080/
+   http://localhost:3000/
 
 You should see the sample GUI for the Student Budget & Expenses Tracker.
 

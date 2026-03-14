@@ -75,7 +75,7 @@ We added a profile page where users can:
 - view their values in another currency
 
 This is especially useful for international students.
-### York University Cost Estimator
+### 7. York University Cost Estimator
 
 One of the major features added in this iteration is a York University Cost Estimator.
 

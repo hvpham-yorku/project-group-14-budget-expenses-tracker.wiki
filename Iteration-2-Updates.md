@@ -178,6 +178,12 @@ Frontend / GUI
 This is different from Iteration 1 because the service no longer talks directly to only the stub store.
 
 ---
+### Added User Stories
+![IMG_1702](https://github.com/user-attachments/assets/6726c081-6678-40ff-99b6-7f91c2f0ac51)s
+
+![IMG_1703](https://github.com/user-attachments/assets/4b98f079-8bfb-4c71-99c5-a44645e0e21d)
+
+---
 
 ## Summary
 

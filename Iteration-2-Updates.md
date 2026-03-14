@@ -75,16 +75,30 @@ We added a profile page where users can:
 - view their values in another currency
 
 This is especially useful for international students.
+### York University Cost Estimator
 
-### 7. York University cost estimator
-We added a new York-specific feature that estimates:
-- tuition cost
-- residence cost
-- dining plan cost
-- books and supplies
+One of the major features added in this iteration is a York University Cost Estimator.
+
+During the first deliverable presentation, the professor pointed out that many budgeting or expense tracking apps already exist and asked what makes our system unique. Based on that feedback, we decided to add a feature that would make the tracker more useful specifically for York University students.
+
+The York Cost Estimator allows students to estimate the cost of attending York by selecting information such as:
+
+- faculty
+- program
+- student type (domestic or international)
+- residence
+- room type
+- dining plan
+
+Using this information, the system calculates estimated costs including:
+
+- tuition (per credit and total)
+- residence fees
+- dining plan costs
+- estimated books and supplies
 - additional residence fees
 
-This makes the tracker more useful specifically for York University students and gives the project a stronger unique feature.
+This gives York students a clearer idea of what their total expenses might look like for the academic year. Instead of manually calculating these costs, students can see an estimate directly inside the budgeting application, which helps them plan their finances more effectively.
 
 ---
 

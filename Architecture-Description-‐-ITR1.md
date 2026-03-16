@@ -19,19 +19,37 @@ We intentionally kept the design simple so it is easy to test and extend in late
 Our system is divided into a few clear layers.
 
 ---
+## Running the Application
 
-### 1. GUI
+### 1. Start the Backend
 
-The GUI for Iteration 1 is a simple HTML page.
+Navigate to the backend folder:
 
-Location:
-src/main/resources/static/index.html
+cd backend
 
-It is automatically served by Spring Boot at:
+Run with in-memory / stub database :
 
-http://localhost:8080/
+./mvnw spring-boot:run -Dspring-boot.run.profiles=h2
 
-This page is only meant to demonstrate the basic user interface for this iteration.
+
+The backend runs on:
+
+http://localhost:8080
+
+---
+
+### 2. Start the Frontend
+
+Open another terminal and run:
+
+cd frontend  
+npm install  
+npm start  
+
+The frontend runs on:
+
+http://localhost:3000
+
 
 ---
 

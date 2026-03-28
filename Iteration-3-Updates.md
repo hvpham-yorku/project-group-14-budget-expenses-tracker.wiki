@@ -16,3 +16,9 @@
 
 ### Summary
 Iteration 3 focused a lot on making the app more realistic and more useful for students. The biggest changes were the flexible housing estimator, the shared expenses feature, the expansion of tuition data, and cleaning up the dashboard by separating detailed spending features into their own section.
+
+
+
+###Updated Architecture Diagram
+<img width="2012" height="789" alt="ArchitectureDiagrameecs2311iTER3updated drawio" src="https://github.com/user-attachments/assets/ec5a43f5-da80-46de-9a11-38a65af2dd09" />
+
